@@ -1,0 +1,6 @@
+@Hangtime.Api_HostAddress = http://localhost:5168
+
+GET {{Hangtime.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
