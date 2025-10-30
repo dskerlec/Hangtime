@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Hangtime.Api")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+fae49b3f3dbead011ef6874c12d30da71c283414")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+70b859ce4fb2e3a29be7971661ddb703f05f486a")]
 [assembly: System.Reflection.AssemblyProductAttribute("Hangtime.Api")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Hangtime.Api")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
